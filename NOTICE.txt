@@ -1,0 +1,8 @@
+Stockfish 19 Lite, single-threaded WebAssembly build.
+Files: stockfish-19-lite-single.js and stockfish-19-lite-single.wasm
+Source: https://github.com/nmrugg/stockfish.js/releases/tag/v19.0.1
+Upstream engine: https://github.com/official-stockfish/Stockfish
+License: GPL-3.0-or-later. https://www.gnu.org/licenses/gpl-3.0.html
+
+This build is single-threaded. It does not need SharedArrayBuffer or
+Cross-Origin-Opener-Policy / Cross-Origin-Embedder-Policy headers.
